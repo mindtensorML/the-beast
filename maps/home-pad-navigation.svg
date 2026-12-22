@@ -20,8 +20,8 @@
 <text text-anchor="start" x="72.5" y="-1017.2" font-family="DejaVu Serif" font-size="11.00">The nightly round, a failed pad check, the pad guard&#39;s restart, or the ED or the</text>
 <text text-anchor="start" x="72.5" y="-1005.2" font-family="DejaVu Serif" font-size="11.00">family finding a press confusing.</text>
 <text text-anchor="start" x="12.5" y="-982.2" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Inputs</text>
-<text text-anchor="start" x="72.5" y="-987.2" font-family="DejaVu Serif" font-size="11.00">tv&#45;pad status (~/.cache/tv&#45;pad.json), its journal, the pad guard log on the</text>
-<text text-anchor="start" x="72.5" y="-975.2" font-family="DejaVu Serif" font-size="11.00">server, the ED&#39;s feedback.</text>
+<text text-anchor="start" x="72.5" y="-987.2" font-family="DejaVu Serif" font-size="11.00">tv&#45;pad status (), its journal, the pad guard log on the server, the ED&#39;s</text>
+<text text-anchor="start" x="72.5" y="-975.2" font-family="DejaVu Serif" font-size="11.00">feedback.</text>
 <text text-anchor="start" x="12.5" y="-952.2" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Outputs</text>
 <text text-anchor="start" x="72.5" y="-957.2" font-family="DejaVu Serif" font-size="11.00">One scheme everywhere (C, V, A and X short presses, hold cancels), a menu that</text>
 <text text-anchor="start" x="72.5" y="-945.2" font-family="DejaVu Serif" font-size="11.00">lists what the family does, and a pad that is always read.</text>

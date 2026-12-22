@@ -12,7 +12,7 @@
 <text text-anchor="start" x="12" y="-983.45" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Process</text>
 <text text-anchor="start" x="72" y="-982.45" font-family="DejaVu Serif" font-size="11.00">Market Research and Pitch Claims</text>
 <text text-anchor="start" x="12" y="-965.45" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Owner</text>
-<text text-anchor="start" x="72" y="-964.45" font-family="DejaVu Serif" font-size="11.00">Nova (Kickstarter)</text>
+<text text-anchor="start" x="72" y="-964.45" font-family="DejaVu Serif" font-size="11.00">Nova (Launch)</text>
 <text text-anchor="start" x="12" y="-941.45" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Purpose</text>
 <text text-anchor="start" x="72" y="-946.45" font-family="DejaVu Serif" font-size="11.00">To keep the market research current and sourced, and to see that every claim in</text>
 <text text-anchor="start" x="72" y="-934.45" font-family="DejaVu Serif" font-size="11.00">the pitch rests on something Beast has proven.</text>
@@ -32,7 +32,7 @@
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
 <polygon fill="#f4f4f4" stroke="#888888" points="99,-8 99,-801.25 285,-801.25 285,-8 99,-8"/>
-<text text-anchor="middle" x="160" y="-788.45" font-family="DejaVu Serif" font-size="11.00">Nova (Kickstarter)</text>
+<text text-anchor="middle" x="178" y="-788.45" font-family="DejaVu Serif" font-size="11.00">Ines (Kickstarter deputy)</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>

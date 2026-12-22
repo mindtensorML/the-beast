@@ -12,7 +12,7 @@
 <text text-anchor="start" x="12" y="-885.2" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Process</text>
 <text text-anchor="start" x="72" y="-884.2" font-family="DejaVu Serif" font-size="11.00">Testing a Site Design on the Backer Panel</text>
 <text text-anchor="start" x="12" y="-867.2" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Owner</text>
-<text text-anchor="start" x="72" y="-866.2" font-family="DejaVu Serif" font-size="11.00">Willa (Website)</text>
+<text text-anchor="start" x="72" y="-866.2" font-family="DejaVu Serif" font-size="11.00">Nova (Launch)</text>
 <text text-anchor="start" x="12" y="-837.2" font-family="DejaVu Serif" font-weight="bold" font-size="11.00">Purpose</text>
 <text text-anchor="start" x="72" y="-848.2" font-family="DejaVu Serif" font-size="11.00">To test each new page or redesign on the simulated backer panel before any real</text>
 <text text-anchor="start" x="72" y="-836.2" font-family="DejaVu Serif" font-size="11.00">person sees it, revising until it scores well, and to leave the launch to the</text>
@@ -32,7 +32,7 @@
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
 <polygon fill="#f4f4f4" stroke="#888888" points="26.5,-8 26.5,-703 321.5,-703 321.5,-8 26.5,-8"/>
-<text text-anchor="middle" x="78.5" y="-690.2" font-family="DejaVu Serif" font-size="11.00">Willa (Website)</text>
+<text text-anchor="middle" x="99" y="-690.2" font-family="DejaVu Serif" font-size="11.00">Willa (Website deputy)</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>
